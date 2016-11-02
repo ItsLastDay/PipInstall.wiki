@@ -1,7 +1,7 @@
 ## Machine learning features we could use:
 
 Mike:
- - number of first-person\second-person words (can we do it using pymorphy?);
+ - number of first-person\second-person words;
  - number of subjective/objective terms;
  - meta-information about review: author name, number of reviews by the same author, described product, distribution of votes for the same thing, ...;
 
