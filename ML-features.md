@@ -5,8 +5,6 @@ Mike:
  - number of subjective/objective terms;
  - meta-information about review: author name, number of reviews by the same author, described product, distribution of votes for the same thing, ...;
 
-
-
 Boris:
  - length of review (normalized? square of normalized?)
  - number of CAPS words;
@@ -19,10 +17,10 @@ Lesya:
  - number of exclamation marks, smileys, ...
  - mean length of word;
  - number of synonym words inside the review;
- - bag of words representation of review (maybe look at only top-100);
 
 Misha:
  - number of spelling mistakes;
+ - bag of words representation of review (maybe look at only top-100);
 
 
 For some features we could use syntactic analysis. Search here:
