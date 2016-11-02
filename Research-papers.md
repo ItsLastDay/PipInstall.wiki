@@ -2,6 +2,7 @@
 for Mining Feature-Opinion Pairs from Web Opinion Sources](https://arxiv.org/ftp/arxiv/papers/1312/1312.6962.pdf)
 
 Subjectivity is used as a feature in one spam review research paper. 
+
 2. [Survey of review spam detection using machine learning techniques](https://journalofbigdata.springeropen.com/articles/10.1186/s40537-015-0029-9)
 
 Interesting ideas:
