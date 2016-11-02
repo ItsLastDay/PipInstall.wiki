@@ -1,7 +1,6 @@
 ## Machine learning features we could use:
 
 Mike:
- - number of spelling mistakes;
  - number of first-person\second-person words (can we do it using pymorphy?);
  - number of subjective/objective terms;
  - meta-information about review: author name, number of reviews by the same author, described product, distribution of votes for the same thing, ...;
@@ -22,6 +21,8 @@ Lesya:
  - number of synonym words inside the review;
  - bag of words representation of review (maybe look at only top-100);
 
+Misha:
+ - number of spelling mistakes;
 
 
 For some features we could use syntactic analysis. Search here:
