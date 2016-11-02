@@ -18,7 +18,7 @@ Lesya:
  - number of exclamation marks, smileys, ... ([implementation](https://github.com/ItsLastDay/PipInstall/blob/master/test_model/feature_number_exclamation.py))
  - mean length of word (words are normalized using Mystem [implementation](https://github.com/ItsLastDay/PipInstall/blob/master/test_model/feature_mean_len_word.py));
  - number of synonym words inside the review ([implementation](https://github.com/ItsLastDay/PipInstall/blob/master/test_model/feature_synonim.py) uses synonym dictionary from Internet);
- - meta-information about review: author name, number of reviews by the same author, described product, distribution of votes for the same thing, ... ([implementated](https://github.com/ItsLastDay/PipInstall/blob/master/test_model/feature_meta.py): author name, is anonymous, shop id, number of reviews by the same author);
+ - meta-information about review: author name, number of reviews by the same author, described product, distribution of votes for the same thing, ... ([implemented](https://github.com/ItsLastDay/PipInstall/blob/master/test_model/feature_meta.py): author name, is anonymous, shop id, number of reviews by the same author);
 
 Misha:
  - number of spelling mistakes ([implemented](https://github.com/ItsLastDay/PipInstall/blob/master/test_model/feature_spelling.py) using [Enchant](http://pythonhosted.org/pyenchant/tutorial.html) library);
