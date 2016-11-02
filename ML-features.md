@@ -3,7 +3,7 @@
 Mike:
  - number of first-person\second-person words;
  - number of subjective/objective terms;
- - meta-information about review: author name, number of reviews by the same author, described product, distribution of votes for the same thing, ...;
+
 
 Boris:
  - length of review (normalized? square of normalized?)
@@ -17,6 +17,7 @@ Lesya:
  - number of exclamation marks, smileys, ...
  - mean length of word;
  - number of synonym words inside the review;
+ - meta-information about review: author name, number of reviews by the same author, described product, distribution of votes for the same thing, ...;
 
 Misha:
  - number of spelling mistakes;
