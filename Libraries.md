@@ -18,4 +18,5 @@ of classifiers, metrics and helper functions;
 ## Tried to, but unused libraries
  - [Freeling](http://nlp.lsi.upc.edu/freeling/): supposed to solve many NLP problems, particularly for russian 
 language. Has 3Gb+ requirements for hard drive + scary installation routine;
- - [pymorphy2](http://pymorphy2.readthedocs.io/en/latest/) - superseded by Mystem.
+ - [pymorphy2](http://pymorphy2.readthedocs.io/en/latest/) - superseded by Mystem;
+ - [pyrus](https://github.com/irokez/Pyrus/) and [opencorpora](https://github.com/OpenCorpora/opencorpora). We thought about employing syntactic analysis as a machine learning feature. And then we forgot why and how we could use it.
