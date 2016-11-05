@@ -1,4 +1,4 @@
-## Machine learning features we could use:
+## Machine learning features we use:
 
 Mike:
  - number of first-person/second-person words ([implementation](https://github.com/ItsLastDay/PipInstall/blob/master/test_model/feature_extractors/feature_firstperson.py));
@@ -23,8 +23,3 @@ Lesya:
 Misha:
  - number of spelling mistakes ([implemented](https://github.com/ItsLastDay/PipInstall/blob/master/test_model/feature_extractors/feature_spelling.py) using [Enchant](http://pythonhosted.org/pyenchant/tutorial.html) library);
  - bag of words representation of review ([implemented](https://github.com/ItsLastDay/PipInstall/blob/master/test_model/feature_extractors/feature_words_vector.py) using sklearn and nltk);
-
-
-For some features we could use syntactic analysis. Search here:
- - https://github.com/OpenCorpora/opencorpora
- - https://github.com/irokez/Pyrus/
