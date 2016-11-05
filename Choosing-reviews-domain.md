@@ -15,5 +15,5 @@ After brief voting, we came up with the following candidate domains:
  4. Youtube videos.
 
 Each of us was responsible for one domain, and was searching for possible review sources for ~1.5 hour. Then we've discussed our findings and concluded **E-markets** to be the most perspective domain:
- - it has one big source of russian reviews: [https://market.yandex.ru/](Yandex.Market) (which gives instant review gathering);
+ - it has one big source of russian reviews: [Yandex.Market](https://market.yandex.ru/) (which gives instant review gathering);
  - we can deduce some heuristics for searching probable paid reviews (other domains appeared to be harder).
